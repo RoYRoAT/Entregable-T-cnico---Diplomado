@@ -1,0 +1,28 @@
+import React from 'react';
+
+const iconProps = {
+    className: "w-6 h-6 inline-block",
+    viewBox: "0 0 24 24",
+    fill: "currentColor",
+    strokeWidth: "1.5",
+    stroke: "currentColor"
+};
+
+export const SearchIcon = () => <svg {...iconProps} fill="none"><path strokeLinecap="round" strokeLinejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" /></svg>;
+export const MapIcon = () => <svg {...iconProps} fill="none"><path strokeLinecap="round" strokeLinejoin="round" d="M9 20.25h6m-3-3.75v3.75M15 3.75H9a2.25 2.25 0 0 0-2.25 2.25v1.5a2.25 2.25 0 0 0 2.25 2.25h6a2.25 2.25 0 0 0 2.25-2.25v-1.5A2.25 2.25 0 0 0 15 3.75Z" /></svg>;
+export const CarpoolIcon = () => <svg {...iconProps}><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z" /></svg>;
+export const BicycleIcon = () => <svg {...iconProps}><path d="M12 2c-3.31 0-6 2.69-6 6s2.69 6 6 6 6-2.69 6-6-2.69-6-6-6zm0 10c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4z" /><path d="M19 12h-2.1c-.45 2.76-2.92 4.96-5.89 4.96s-5.44-2.2-5.89-4.96H3c-1.66 0-3 1.34-3 3v2h24v-2c0-1.66-1.34-3-3-3z" /></svg>;
+export const UserIcon = () => <svg {...iconProps}><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" /></svg>;
+export const MenuIcon = () => <svg {...iconProps} fill="none"><path strokeLinecap="round" strokeLinejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" /></svg>;
+export const BackIcon = () => <svg {...iconProps} fill="none"><path strokeLinecap="round" strokeLinejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5" /></svg>;
+export const WalkIcon = () => <svg {...iconProps}><path d="M13.5 5.5c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zM9.8 8.9L7 14.7l-2.1-2c-.5-.5-1.2-.5-1.7 0L2 14v6h2v-4.5l1.6-1.6c.4-.4 1.1-.5 1.6-.1l2.9 2.2c.8.6 1.9.4 2.5-.4L16 12l-4-4-2.2 1.9zM19 13v-2h-2c-1.1 0-2 .9-2 2v2h-2v2h2v2h2v-2h2v-2z" /></svg>;
+export const BusIcon = () => <svg {...iconProps}><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.18c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z" /></svg>;
+export const TransmiIcon = () => <svg {...iconProps} fill="none"><path strokeLinecap="round" strokeLinejoin="round" d="M3.75 21h16.5M3.75 3h16.5M5.25 3v18m13.5-18v18M9 6.75h6m-6 4.5h6m-6 4.5h6" /></svg>;
+export const LeafIcon = () => <svg {...iconProps} fill="none"><path strokeLinecap="round" strokeLinejoin="round" d="M12 21a9 9 0 0 0 9-9h-9v9Z" /><path strokeLinecap="round" strokeLinejoin="round" d="M12 3a9 9 0 0 1 9 9h-9V3Z" /><path strokeLinecap="round" strokeLinejoin="round" d="M3 12a9 9 0 0 0 9 9V12H3Z" /><path strokeLinecap="round" strokeLinejoin="round" d="M21 12a9 9 0 0 1-9 9V12h9Z" /></svg>;
+export const ChatIcon = () => <svg {...iconProps} fill="none"><path strokeLinecap="round" strokeLinejoin="round" d="M2.25 12.76c0 1.6 1.123 2.994 2.707 3.227 1.068.157 2.148.279 3.238.364.49.03.974.017 1.465-.042a2.25 2.25 0 0 1 2.123 2.123c.042.491.054.975.029 1.465a4.505 4.505 0 0 1-3.238.364c-1.584.233-2.707 1.626-2.707 3.228V21M16.5 12.76c0-1.6-1.123-2.994-2.707-3.227-1.068-.157-2.148-.279-3.238-.364-.49-.03-.974-.017-1.465.042a2.25 2.25 0 0 1-2.123-2.123c-.042-.491-.054-.975-.029-1.465a4.505 4.505 0 0 1 3.238-.364c1.584-.233 2.707-1.626 2.707-3.228V3" /></svg>;
+export const CalendarIcon = () => <svg {...iconProps} fill="none"><path strokeLinecap="round" strokeLinejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0h18M12 12.75h.008v.008H12v-.008Z" /></svg>;
+export const AlertIcon = () => <svg {...iconProps} fill="none"><path strokeLinecap="round" strokeLinejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126ZM12 15.75h.008v.008H12v-.008Z" /></svg>;
+export const AirQualityIcon = () => <svg {...iconProps} fill="none"><path strokeLinecap="round" strokeLinejoin="round" d="M3.75 12h16.5m-16.5 3.75h16.5M3.75 19.5h16.5M5.625 4.5h12.75a1.875 1.875 0 0 1 0 3.75H5.625a1.875 1.875 0 0 1 0-3.75Z" /></svg>;
+export const NewsIcon = () => <svg {...iconProps} fill="none"><path strokeLinecap="round" strokeLinejoin="round" d="M12 7.5h1.5m-1.5 3h1.5m-7.5 3h7.5m-7.5 3h7.5m3-9h3.375c.621 0 1.125.504 1.125 1.125V21h-11.25v-6.75A2.25 2.25 0 0 1 6.75 12H12m0-4.5H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75v-4.875c0-.621.504-1.125 1.125-1.125h3.375V9.375c0-.621-.504-1.125-1.125-1.125H12Z" /></svg>;
+export const SettingsIcon = () => <svg {...iconProps} fill="none"><path strokeLinecap="round" strokeLinejoin="round" d="M9.594 3.94c.09-.542.56-1.009 1.11-1.226.55-.217 1.156-.217 1.706 0 .55.217 1.02.684 1.11 1.226l.043.25a2.25 2.25 0 0 1 0 1.523l-.043.25c-.09.542-.56 1.009-1.11 1.226-.55.217-1.156.217-1.706 0-.55-.217-1.02-.684-1.11-1.226L9.5 6.488a2.25 2.25 0 0 1 0-1.523l.094-.525ZM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm-4.243-1.057a6 6 0 0 0 8.486 0 6 6 0 0 0-8.486 0ZM12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z" /></svg>;
+
